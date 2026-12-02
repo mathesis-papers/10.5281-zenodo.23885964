@@ -36,15 +36,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23885964/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23885964-a-negative-answer-to-kang-jager-s-question-1-10-on-permutative-lifts/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23885964/kang-jager-2026-universal-permutative-lift-refutation/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23885964/kang-jager-2026-universal-permutative-lift-refutation/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23885964-a-negative-answer-to-kang-jager-s-question-1-10-on-permutative-lifts/kang-jager-2026-universal-permutative-lift-refutation/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23885964-a-negative-answer-to-kang-jager-s-question-1-10-on-permutative-lifts/kang-jager-2026-universal-permutative-lift-refutation/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23885964/kang-jager-2026-universal-permutative-lift-refutation/slides/) ([sources](books/kang-jager-2026-universal-permutative-lift-refutation/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23885964/kang-jager-2026-universal-permutative-lift-refutation/films/) ([sources](books/kang-jager-2026-universal-permutative-lift-refutation/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23885964-a-negative-answer-to-kang-jager-s-question-1-10-on-permutative-lifts/kang-jager-2026-universal-permutative-lift-refutation/slides/) ([sources](books/kang-jager-2026-universal-permutative-lift-refutation/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23885964-a-negative-answer-to-kang-jager-s-question-1-10-on-permutative-lifts/kang-jager-2026-universal-permutative-lift-refutation/films/) ([sources](books/kang-jager-2026-universal-permutative-lift-refutation/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23885964/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23885964-a-negative-answer-to-kang-jager-s-question-1-10-on-permutative-lifts/mathesis-materials.json).
 
 ## Book and formalization
 
